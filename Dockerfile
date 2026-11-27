@@ -1,4 +1,4 @@
-FROM php:8.3-fpm-alpine
+FROM php:8.4-fpm-alpine
 
 RUN apk add --no-cache caddy \
     gettext-dev icu-dev libxml2-dev openldap-dev postgresql-dev \
