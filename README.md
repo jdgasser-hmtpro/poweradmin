@@ -1,3 +1,6 @@
+# Mise à jour php8.4 18/12/2026
+
+
 # Poweradmin
 
 [![release](https://img.shields.io/github/v/release/poweradmin/poweradmin)](https://github.com/poweradmin/poweradmin/releases)
